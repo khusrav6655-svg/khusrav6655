@@ -1,7 +1,7 @@
 # MironShop — договорённости между частями
 
 Сервер: Flask (`app.py`), база SQLite (`db.py`), логика (`services.py`), Telegram (`tg.py`).
-Запуск для проверки: `RATE_LIMIT=0 python run.py` (порт 8080) либо `app.get_app().test_client()`.
+Запуск для проверки: `RATE_LIMIT=0 python run.py` (порт 4444) либо `app.get_app().test_client()`.
 Демо-данные: `python manage.py demo`; владелец: `python manage.py admin` (в тестах: `manage.make_admin("owner","strongpass1")`).
 
 ## Правила для любого фронтенда

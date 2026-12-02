@@ -29,7 +29,7 @@ def main():
     import backup
     backup.start_auto()
     host = os.environ.get("HOST", "0.0.0.0")
-    port = int(os.environ.get("PORT", "8080"))
+    port = int(os.environ.get("PORT", "4444"))
     con = db.connect()
     has_admin = con.execute("SELECT COUNT(*) FROM admins").fetchone()[0]
     con.close()
