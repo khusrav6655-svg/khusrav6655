@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-fs="md">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MironShop — электрика и товары для дома</title>
+<meta name="description" content="Электрика, инструмент и товары для дома в Таджикистане. Цены в сомони, заказ за минуту.">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/static/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/shop/css/shop.css">
+</head>
+<body>
+
+<!-- ============ Приветствие: 4 слайда ============ -->
+<section id="intro" class="intro" aria-label="Приветствие" hidden>
+  <div class="intro-bars" id="introBars"><i></i><i></i><i></i><i></i></div>
+  <button class="intro-skip" id="introSkip" type="button">Пропустить</button>
+  <div class="intro-stage" id="introStage">
+
+    <!-- 1. Свет -->
+    <div class="slide s1" data-slide>
+      <svg class="art" viewBox="0 0 240 240" aria-hidden="true">
+        <circle class="halo" cx="120" cy="105" r="95"/>
+        <g class="rays" stroke-linecap="round">
+          <path d="M120 8v22M52 36l15 15M188 36l-15 15M20 105h22M200 105h22"/>
+        </g>
+        <path class="bulb" d="M120 40c-32 0-52 22-52 50 0 20 10 33 22 44 6 6 8 12 8 22h44c0-10 2-16 8-22 12-11 22-24 22-44 0-28-20-50-52-50z"/>
+        <path class="fil" d="M104 140l8-30 8 18 8-18 8 30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="base" x="98" y="158" width="44" height="12" rx="4"/>
+        <rect class="base" x="102" y="174" width="36" height="10" rx="4"/>
+        <path class="base" d="M110 188h20l-4 10h-12z"/>
+      </svg>
+      <h2>MironShop</h2>
+      <p>Электрика и товары для дома — в одном месте</p>
+    </div>
+
+    <!-- 2. Электрика -->
+    <div class="slide s2" data-slide>
+      <svg class="art" viewBox="0 0 240 240" aria-hidden="true">
+        <path class="wire" d="M10 60 C70 60 60 120 120 120 S170 180 230 180" fill="none" stroke-linecap="round"/>
+        <path class="wire flow" d="M10 60 C70 60 60 120 120 120 S170 180 230 180" fill="none" stroke-linecap="round"/>
+        <rect class="plug" x="24" y="170" width="54" height="40" rx="10"/>
+        <rect class="pin" x="36" y="154" width="8" height="18" rx="2"/>
+        <rect class="pin" x="58" y="154" width="8" height="18" rx="2"/>
+        <rect class="sock" x="150" y="28" width="64" height="64" rx="14"/>
+        <circle class="hole" cx="170" cy="60" r="5"/><circle class="hole" cx="194" cy="60" r="5"/>
+        <path class="bolt" d="M120 98l-14 28h14l-8 26 26-34h-15l10-20z"/>
+      </svg>
+      <h2>Электрика</h2>
+      <p>Кабель, розетки, автоматы, лампы и щиты — проверенные марки</p>
+    </div>
+
+    <!-- 3. Инструмент и дом -->
+    <div class="slide s3" data-slide>
+      <svg class="art" viewBox="0 0 240 240" aria-hidden="true">
+        <g class="tool t1"><rect x="40" y="150" width="28" height="70" rx="8" class="grip"/><path d="M34 150h40l-4-46H38z" class="metal"/><rect x="48" y="86" width="12" height="20" rx="3" class="metal"/></g>
+        <g class="tool t2"><path d="M96 70h78a10 10 0 0 1 0 20h-18v120a10 10 0 0 1-20 0V90H96z" class="metal"/></g>
+        <g class="tool t3"><path d="M190 80l22-22 12 12-22 22z" class="metal"/><rect x="186" y="106" width="16" height="104" rx="6" class="grip" transform="rotate(-14 194 158)"/></g>
+        <circle class="spark" cx="120" cy="40" r="6"/><circle class="spark sp2" cx="70" cy="60" r="4"/><circle class="spark sp3" cx="200" cy="40" r="5"/>
+      </svg>
+      <h2>Всё для дома и ремонта</h2>
+      <p>Инструмент, крепёж, хозтовары — без поездок по рынкам</p>
+    </div>
+
+    <!-- 4. Доставка -->
+    <div class="slide s4" data-slide>
+      <svg class="art" viewBox="0 0 260 240" aria-hidden="true">
+        <g class="road"><path d="M0 196h260" /><path d="M10 212h40M80 212h40M150 212h40M220 212h30" /></g>
+        <g class="truck">
+          <rect x="30" y="110" width="120" height="74" rx="8" class="box"/>
+          <path d="M150 128h44l22 30v26h-66z" class="cab"/>
+          <path d="M162 138h26l12 18h-38z" class="glass"/>
+          <circle cx="70" cy="190" r="16" class="wheel"/><circle cx="184" cy="190" r="16" class="wheel"/>
+          <path d="M62 140l12 12 22-24" class="tick" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+      <h2>Заказ за минуту</h2>
+      <p>Выберите товар, оформите заказ — мы позвоним и привезём</p>
+      <button class="btn big" id="introGo" type="button">Открыть каталог</button>
+    </div>
+  </div>
+  <div class="intro-tap l" id="introPrev" aria-hidden="true"></div>
+  <div class="intro-tap r" id="introNext" aria-hidden="true"></div>
+</section>
+
+<!-- ============ Магазин ============ -->
+<div id="app" class="app" hidden>
+  <div id="announce" class="announce" hidden></div>
+  <header class="top" id="top"></header>
+  <main id="main" class="main"></main>
+  <footer class="foot" id="foot"></footer>
+  <nav class="tabbar" id="tabbar"></nav>
+</div>
+
+<div id="drawer" class="drawer" hidden></div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">Для работы магазина нужен включённый JavaScript.</p></noscript>
+<script src="/static/shop/js/shop.js" defer></script>
+</body>
+</html>
